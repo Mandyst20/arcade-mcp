@@ -1,0 +1,48 @@
+{
+  "company_name": "Uw Bedrijfsnaam",
+  "contact": {
+    "email": "info@uwbedrijf.nl",
+    "telefoon": "+31 20 123 4567",
+    "adres": "Voorbeeldstraat 1, 1234 AB Amsterdam"
+  },
+  "openingstijden": {
+    "maandag_vrijdag": "09:00 - 17:30",
+    "zaterdag": "10:00 - 14:00",
+    "zondag": "Gesloten"
+  },
+  "faq": [
+    {
+      "question": "Wat zijn jullie openingstijden?",
+      "answer": "We zijn open op maandag t/m vrijdag van 09:00 tot 17:30 en op zaterdag van 10:00 tot 14:00."
+    },
+    {
+      "question": "Hoe kan ik contact opnemen?",
+      "answer": "U kunt ons bereiken via info@uwbedrijf.nl of telefonisch op +31 20 123 4567."
+    },
+    {
+      "question": "Wat is de levertijd?",
+      "answer": "Standaard leveren we binnen 2-3 werkdagen. Spoed levering is mogelijk binnen 24 uur."
+    },
+    {
+      "question": "Kunnen jullie een offerte maken?",
+      "answer": "Ja, neem contact met ons op via email of telefoon en we sturen u binnen 1 werkdag een offerte."
+    }
+  ],
+  "products": [
+    {
+      "name": "Starter Pakket",
+      "description": "Ideaal voor kleine bedrijven. Inclusief basis functionaliteiten en e-mail support.",
+      "price": "€49 per maand"
+    },
+    {
+      "name": "Business Pakket",
+      "description": "Voor groeiende bedrijven. Alle functies van Starter plus prioriteit support en maandelijkse rapportages.",
+      "price": "€149 per maand"
+    },
+    {
+      "name": "Enterprise Pakket",
+      "description": "Op maat gemaakt voor grote organisaties. Onbeperkte gebruikers, dedicated support en SLA garantie.",
+      "price": "Vanaf €499 per maand — neem contact op voor een offerte"
+    }
+  ]
+}
